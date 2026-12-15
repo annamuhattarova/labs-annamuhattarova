@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)TrainingViewer\Services\WorkoutReaders.cs" />
+  </ItemGroup>
+</Project>

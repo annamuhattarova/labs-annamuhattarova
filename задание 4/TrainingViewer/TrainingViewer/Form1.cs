@@ -178,13 +178,8 @@ namespace TrainingViewer
 
             try
             {
+                _currentWorkout.AltitudePoints = _currentAltitudePoints;
                 _workoutService.Add(_currentWorkout);
-
-                foreach (var point in _currentAltitudePoints)
-                {
-                    point.WorkoutId = _currentWorkout.Id;
-                    _altitudeService.Add(point);
-                }
 
                 MessageBox.Show("Успешно сохранено в БД!");
                 _currentWorkout = null;

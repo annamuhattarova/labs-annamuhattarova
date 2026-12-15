@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
 using TrainingViewer.Attributes;
 
 namespace TrainingViewer.Data
@@ -19,6 +20,9 @@ namespace TrainingViewer.Data
 
         [ColumnTitle("Дистанция, м"), ColumnWidth(100)]
         public double Distance { get; set; }
+
+        [ColumnVisible(false)]
+        public List<AltitudePoint> AltitudePoints { get; set; } = new List<AltitudePoint>();
     }
 
     public class AltitudePoint
@@ -34,6 +38,9 @@ namespace TrainingViewer.Data
 
         [ColumnTitle("ID тренировки"), ColumnWidth(110)]
         public int WorkoutId { get; set; }
+
+        [ColumnVisible(false)]
+        public Workout Workout { get; set; }
     }
 
     public class WorkoutContext : DbContext
@@ -45,5 +52,13 @@ namespace TrainingViewer.Data
 
         public DbSet<Workout> Workouts { get; set; }
         public DbSet<AltitudePoint> AltitudePoints { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Workout>()
+                .HasMany(workout => workout.AltitudePoints)
+                .WithOne(point => point.Workout)
+                .HasForeignKey(point => point.WorkoutId);
+        }
     }
 }

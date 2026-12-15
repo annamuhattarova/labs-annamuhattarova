@@ -202,6 +202,7 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="Практическая работа 4.docx" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

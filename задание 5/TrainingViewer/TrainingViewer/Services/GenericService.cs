@@ -13,13 +13,6 @@ namespace TrainingViewer.Services
         public Service(WorkoutContext context)
         {
             _context = context;
-        }
-
-        public List<T> GetAll()
-        {
-            return _context.Set<T>().ToList();
-        }
-
         public T GetById(int id)
         {
             return _context.Set<T>().Find(id);
@@ -29,6 +22,13 @@ namespace TrainingViewer.Services
         {
             _context.Set<T>().Add(entity);
             _context.SaveChanges();
+        }
+
+        }
+
+        public List<T> GetAll()
+        {
+            return _context.Set<T>().ToList();
         }
 
         // Фильтрация с Predicate<T>

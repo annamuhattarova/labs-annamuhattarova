@@ -1,4 +1,5 @@
 ﻿using System;
+using System.IO;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using TrainingViewer.Data;
@@ -11,10 +12,29 @@ namespace TrainingViewer
         [STAThread]
         static void Main()
         {
+            string applicationDirectory = AppDomain.CurrentDomain.BaseDirectory;
+            DirectoryInfo solutionDirectory = new DirectoryInfo(applicationDirectory);
+            while (solutionDirectory != null && solutionDirectory.GetFiles("*.sln").Length == 0)
+            {
+                solutionDirectory = solutionDirectory.Parent;
+            }
+
+            string databaseDirectory = solutionDirectory == null
+                ? applicationDirectory
+                : solutionDirectory.FullName;
+            string databasePath = Path.Combine(databaseDirectory, "workouts.db");
+            string previousDatabasePath = Path.Combine(applicationDirectory, "workouts.db");
+            if (!File.Exists(databasePath)
+                && !string.Equals(databasePath, previousDatabasePath, StringComparison.OrdinalIgnoreCase)
+                && File.Exists(previousDatabasePath))
+            {
+                File.Copy(previousDatabasePath, databasePath);
+            }
+
             var services = new ServiceCollection();
 
             services.AddDbContext<WorkoutContext>(options =>
-                options.UseSqlite("Data Source=workouts.db"));
+                options.UseSqlite($"Data Source={databasePath}"));
 
             // Регистрируем обобщенный сервис
             services.AddTransient(typeof(Service<>));

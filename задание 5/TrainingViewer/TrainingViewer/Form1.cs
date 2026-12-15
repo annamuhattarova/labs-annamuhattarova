@@ -2,6 +2,7 @@
 using System.ComponentModel;
 using System.IO;
 using System.Windows.Forms;
+using System.Text.Json;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
@@ -9,7 +10,6 @@ using System.Text.Json.Serialization;
 using TrainingViewer.Attributes;
 using TrainingViewer.Data;
 using TrainingViewer.Services;
-using TrainingViewer.Services.Readers;
 
 namespace TrainingViewer
 {
@@ -91,7 +91,7 @@ namespace TrainingViewer
         {
             using (OpenFileDialog openFileDialog = new OpenFileDialog())
             {
-                openFileDialog.Filter = "Файлы тренировок (*.json;*.fit)|*.json;*.fit|JSON files (*.json)|*.json|FIT files (*.fit)|*.fit|All files (*.*)|*.*";
+                openFileDialog.Filter = "Workout files (*.json;*.fit)|*.json;*.fit|JSON files (*.json)|*.json|FIT files (*.fit)|*.fit|All files (*.*)|*.*";
 
                 if (openFileDialog.ShowDialog() != DialogResult.OK)
                 {
@@ -107,10 +107,9 @@ namespace TrainingViewer
 
                 try
                 {
-                    var reader = _readerFactory.Create(openFileDialog.FileName);
-                    var data = reader.Read(openFileDialog.FileName);
-                    _currentWorkout = data.Workout;
-                    _currentAltitudePoints = data.AltitudePoints;
+                    WorkoutData workoutData = _readerFactory.Create(openFileDialog.FileName).Read(openFileDialog.FileName);
+                    _currentWorkout = workoutData.Workout;
+                    _currentAltitudePoints = workoutData.AltitudePoints;
 
                     lblActivityText.Text = "Вид активности: " + _currentWorkout.ActivityType;
                     lblDateTimeText.Text = "Дата и время: " + _currentWorkout.DateTime;
@@ -135,19 +134,14 @@ namespace TrainingViewer
         {
             if (_currentWorkout == null)
             {
-                MessageBox.Show("Сначала загрузите JSON-файл!");
+                MessageBox.Show("Сначала загрузите файл тренировки!");
                 return;
             }
 
             try
             {
+                _currentWorkout.AltitudePoints = _currentAltitudePoints;
                 _workoutService.Add(_currentWorkout);
-
-                foreach (var point in _currentAltitudePoints)
-                {
-                    point.WorkoutId = _currentWorkout.Id;
-                    _altitudeService.Add(point);
-                }
 
                 MessageBox.Show("Успешно сохранено в БД!");
                 _currentWorkout = null;
@@ -182,7 +176,13 @@ namespace TrainingViewer
 
         private void btnFilter_Click(object sender, EventArgs e)
         {
-            var filtered = _altitudeService.Get(p => p.Altitude > 275.0);
+            var displayedPoints = _altitudeBindingSource.DataSource as IEnumerable<AltitudePoint>;
+            if (displayedPoints == null)
+            {
+                displayedPoints = _altitudeService.GetAll();
+            }
+
+            var filtered = displayedPoints.Where(p => p.Altitude > 275.0).ToList();
 
             _altitudeBindingSource.DataSource = filtered;
             _altitudeBindingSource.ResetBindings(false);
