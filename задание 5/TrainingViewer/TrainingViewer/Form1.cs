@@ -15,12 +15,16 @@ namespace TrainingViewer
 {
     public partial class Form1 : Form
     {
+        //Сервисы для работы с таблицами
         private readonly Service<Workout> _workoutService;
         private readonly Service<AltitudePoint> _altitudeService;
         private readonly WorkoutReaderFactory _readerFactory = new WorkoutReaderFactory();
+        //Связывает списки данных с таблицами 
         private readonly BindingSource _workoutBindingSource = new BindingSource();
         private readonly BindingSource _altitudeBindingSource = new BindingSource();
+        //екущая загруженная из файла тренировка (до сохранения в БД)
         private Workout _currentWorkout;
+        //Список точек высоты текущей тренировки (вариант № 3)
         private List<AltitudePoint> _currentAltitudePoints = new List<AltitudePoint>();
 
         public Form1(Service<Workout> workoutService, Service<AltitudePoint> altitudeService)
@@ -29,16 +33,18 @@ namespace TrainingViewer
             _workoutService = workoutService;
             _altitudeService = altitudeService;
 
-            SetupTable();
-            LoadSavedWorkouts();
+            SetupTable(); //Настройка столбоцов через атрибуты 
+            LoadSavedWorkouts(); //Загрузка уже сохраненной тренеровки из бд 
         }
-
+        //Настройка обеих таблиц 
         private void SetupTable()
         {
             dgvWorkouts.AutoGenerateColumns = false;
             dgvAltitude.AutoGenerateColumns = false;
+            //вызов метода настройки для обеих моделей 
             ConfigureGrid<Workout>(dgvWorkouts);
             ConfigureGrid<AltitudePoint>(dgvAltitude);
+            //Привязка таблиц 
             dgvWorkouts.DataSource = _workoutBindingSource;
             dgvAltitude.DataSource = _altitudeBindingSource;
         }
@@ -47,8 +53,8 @@ namespace TrainingViewer
         {
             grid.Columns.Clear();
             grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.None;
-            grid.ReadOnly = true;
-            grid.AllowUserToAddRows = false;
+            grid.ReadOnly = true; //Запрещаем редактировать ячейки вручную
+            grid.AllowUserToAddRows = false; //Убираем пустую строку добавления снизу
 
             foreach (PropertyInfo property in typeof(T).GetProperties())
             {
@@ -71,15 +77,17 @@ namespace TrainingViewer
                 grid.Columns.Add(column);
             }
         }
-
+        //Загрузка списка всех сохраненных тренировок из бд
         private void LoadSavedWorkouts()
         {
             try
             {
+                //Получаем все тренировки 
                 var workouts = _workoutService.GetAll();
                 _workoutBindingSource.DataSource = workouts;
+         
                 cmbWorkouts.DataSource = workouts;
-                cmbWorkouts.DisplayMember = "DateTime";
+                cmbWorkouts.DisplayMember = "DateTime"; //В списке отображаем дату и время
             }
             catch (Exception ex)
             {
@@ -107,7 +115,7 @@ namespace TrainingViewer
 
                 try
                 {
-                    WorkoutData workoutData = _readerFactory.Create(openFileDialog.FileName).Read(openFileDialog.FileName);
+                    WorkoutData workoutData = _readerFactory.Create(openFileDialog.FileName).Read(openFileDialog.FileName);  //десерилизация
                     _currentWorkout = workoutData.Workout;
                     _currentAltitudePoints = workoutData.AltitudePoints;
 
@@ -210,9 +218,9 @@ namespace TrainingViewer
     }
     public class Header
     {
-        [JsonPropertyName("ActivityType")]
+        [JsonPropertyName("ActivityType")]  //атрибут 
         public int ActivityType { get; set; }
-        [JsonPropertyName("DateTime")]
+        [JsonPropertyName("DateTime")] // атрибу 
         public string DateTime { get; set; }
         [JsonPropertyName("Duration")]
         public double Duration { get; set; }

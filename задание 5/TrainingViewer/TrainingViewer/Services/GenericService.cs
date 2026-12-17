@@ -13,6 +13,7 @@ namespace TrainingViewer.Services
         public Service(WorkoutContext context)
         {
             _context = context;
+        }
         public T GetById(int id)
         {
             return _context.Set<T>().Find(id);
@@ -24,7 +25,7 @@ namespace TrainingViewer.Services
             _context.SaveChanges();
         }
 
-        }
+        
 
         public List<T> GetAll()
         {

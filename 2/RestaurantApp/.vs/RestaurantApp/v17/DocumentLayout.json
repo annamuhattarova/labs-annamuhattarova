@@ -1,0 +1,467 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsostavzakaza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsostavzakaza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsostavzakaza.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsostavzakaza.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazyedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazyedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazyedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazyedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazyedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazyedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsostavzakaza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsostavzakaza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazy.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazy.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formzakazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formzakazy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudnikiedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudnikiedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudnikiedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudnikiedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudnikiedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudnikiedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudniki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudniki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudniki.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudniki.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\muhat\\onedrive\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\restaurantapp\\restaurantapp\\formsotrudniki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formsotrudniki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbludaedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbludaedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbludaedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbludaedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbluda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbluda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbluda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbluda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbluda.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbluda.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\restaurantapp\\formbludaedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80712DE2-BEDC-459E-ACF7-4B14F718E602}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formbludaedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSostavZakaza.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSostavZakaza.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSostavZakaza.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAcwFsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:12:01.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSostavZakaza.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSostavZakaza.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSostavZakaza.Designer.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:11:36.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormZakazyEdit.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazyEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.cs",
+              "RelativeToolTip": "RestaurantApp\\FormZakazyEdit.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAcwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:10:48.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormZakazyEdit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazyEdit.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormZakazyEdit.Designer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:10:36.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormZakazyEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazyEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazyEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormZakazyEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:10:31.249Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormSostavZakaza.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSostavZakaza.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSostavZakaza.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormSostavZakaza.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:11:20.175Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormZakazy.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazy.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.cs",
+              "RelativeToolTip": "RestaurantApp\\FormZakazy.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAEwDEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:10:03.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormZakazy.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazy.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormZakazy.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:09:51.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormZakazy.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormZakazy.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormZakazy.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormZakazy.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:09:45.364Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormSotrudnikiEdit.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudnikiEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudnikiEdit.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAcwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:09:15.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormSotrudnikiEdit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudnikiEdit.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudnikiEdit.Designer.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAcwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:09:01.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormSotrudnikiEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudnikiEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudnikiEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudnikiEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:08:55.748Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSotrudniki.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudniki.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudniki.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:08:31.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormSotrudniki.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudniki.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudniki.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:08:11.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormSotrudniki.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormSotrudniki.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormSotrudniki.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormSotrudniki.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:08:02.044Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\Form1.Designer.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:57:11.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.cs",
+              "RelativeToolTip": "RestaurantApp\\Form1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:56:17.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormBludaEdit.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBludaEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.cs",
+              "RelativeToolTip": "RestaurantApp\\FormBludaEdit.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T13:01:31.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormBludaEdit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBludaEdit.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormBludaEdit.Designer.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAcwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T13:01:03.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormBluda.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBluda.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.cs",
+              "RelativeToolTip": "RestaurantApp\\FormBluda.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:58:24.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormBluda.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBluda.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormBluda.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:58:16.298Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:46:04.438Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormBluda.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBluda.Designer.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBluda.Designer.cs",
+              "RelativeToolTip": "RestaurantApp\\FormBluda.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAcwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:59:21.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DbConfig.cs",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\DbConfig.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\DbConfig.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\DbConfig.cs",
+              "RelativeToolTip": "RestaurantApp\\DbConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:53:58.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormBludaEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormBludaEdit.cs",
+              "ToolTip": "C:\\Users\\muhat\\OneDrive\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 1\\RestaurantApp\\RestaurantApp\\FormBludaEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "RestaurantApp\\FormBludaEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T13:00:49.151Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1201,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

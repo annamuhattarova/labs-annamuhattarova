@@ -1,0 +1,10 @@
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\bin\Debug\RestaurantApp.exe.config
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\bin\Debug\RestaurantApp.exe
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\bin\Debug\RestaurantApp.pdb
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.csproj.AssemblyReference.cache
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.Properties.Resources.resources
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.csproj.GenerateResource.cache
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.csproj.CoreCompileInputs.cache
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.exe
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.pdb
+C:\Users\muhat\OneDrive\Desktop\Курсовая 1\RestaurantApp\RestaurantApp\obj\Debug\RestaurantApp.exe.config
