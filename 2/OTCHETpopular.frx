@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="12/17/2026 17:00:00" ReportInfo.Modified="12/17/2026 17:00:00" ReportInfo.CreatorVersion="2026.2.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="popular" ReferenceName="popular" DataType="System.Int32" Enabled="true">
+      <Column Name="НазваниеБлюда" DataType="System.String"/>
+      <Column Name="КоличествоПорций" DataType="System.Int32"/>
+      <Column Name="ОбщаяСумма" DataType="System.Decimal"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="9.45">
+      <TextObject Name="Text11" Left="-9450" Top="-9450" Width="94.5" Height="18.9" Text="popular" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="12.12" Width="718.2" Height="75.6">
+      <TextObject Name="Text6" Left="113.4" Top="9.45" Width="491.4" Height="28.35" Text="рейтинг заказанных блюд по популярности" HorzAlign="Center" Font="Arial, 15pt, style=Bold"/>
+      <ChildBand Name="Child1" Top="90.38" Width="718.2" Height="18.9">
+        <TextObject Name="Text7" Left="47.25" Width="321.3" Height="18.9" Border.Lines="All" Text="Название блюда" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+        <TextObject Name="Text8" Left="368.55" Width="151.2" Height="18.9" Border.Lines="All" Text="Заказано порций" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+        <TextObject Name="Text9" Left="519.75" Width="151.2" Height="18.9" Border.Lines="All" Text="Общая выручка (руб.)" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+      </ChildBand>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="111.95" Width="718.2" Height="28.35" DataSource="popular">
+      <TextObject Name="Text1" Left="47.25" Width="321.3" Height="28.35" Border.Lines="All" Text="[popular.НазваниеБлюда]" HorzAlign="Left" Font="Arial, 10pt"/>
+      <TextObject Name="Text3" Left="368.55" Width="151.2" Height="28.35" Border.Lines="All" Text="[popular.КоличествоПорций]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="519.75" Width="151.2" Height="28.35" Border.Lines="All" Text="[popular.ОбщаяСумма]" HorzAlign="Right" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="142.97" Width="718.2" Height="85.05">
+      <TextObject Name="Text28" Left="340.2" Top="66.15" Width="56.7" Height="18.9" Text="[Page]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <TextObject Name="Text29" Left="510.3" Top="28.35" Width="207.9" Height="18.9" Text="Дата создания:  [Date]" HorzAlign="Center" Font="Arial, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

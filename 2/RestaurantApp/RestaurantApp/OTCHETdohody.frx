@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="12/17/2026 17:00:00" ReportInfo.Modified="12/17/2026 17:00:00" ReportInfo.CreatorVersion="2026.2.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="dohody" ReferenceName="dohody" DataType="System.Int32" Enabled="true">
+      <Column Name="КодЗаказа" DataType="System.Int32"/>
+      <Column Name="ДатаЗаказа" DataType="System.String"/>
+      <Column Name="Официант" DataType="System.String"/>
+      <Column Name="СуммаЗаказа" DataType="System.Decimal"/>
+    </BusinessObjectDataSource>
+    <Parameter Name="dateFrom" DataType="System.String" AsString=""/>
+    <Parameter Name="dateTo" DataType="System.String" AsString=""/>
+    <Parameter Name="totalSum" DataType="System.Decimal" AsString=""/>
+  </Dictionary>
+  <ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="9.45">
+      <TextObject Name="Text11" Left="-9450" Top="-9450" Width="94.5" Height="18.9" Text="dohody" Font="Arial, 10pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="12.12" Width="718.2" Height="75.6">
+      <TextObject Name="Text6" Left="151.2" Top="9.45" Width="415.8" Height="28.35" Text="отчёт о доходах ресторана" HorzAlign="Center" Font="Arial, 16pt, style=Bold"/>
+      <TextObject Name="Text10" Left="151.2" Top="37.8" Width="415.8" Height="18.9" Text="период: с [dateFrom] по [dateTo]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <ChildBand Name="Child1" Top="90.38" Width="718.2" Height="18.9">
+        <TextObject Name="Text7" Left="47.25" Width="94.5" Height="18.9" Border.Lines="All" Text="Код заказа" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+        <TextObject Name="Text8" Left="141.75" Width="132.3" Height="18.9" Border.Lines="All" Text="Дата заказа" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+        <TextObject Name="Text9" Left="274.05" Width="245.7" Height="18.9" Border.Lines="All" Text="Официант" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+        <TextObject Name="Text19" Left="519.75" Width="151.2" Height="18.9" Border.Lines="All" Text="Сумма (руб.)" HorzAlign="Center" Font="Arial, 10pt, style=Bold"/>
+      </ChildBand>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="111.95" Width="718.2" Height="28.35" DataSource="dohody">
+      <TextObject Name="Text1" Left="47.25" Width="94.5" Height="28.35" Border.Lines="All" Text="[dohody.КодЗаказа]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <TextObject Name="Text3" Left="141.75" Width="132.3" Height="28.35" Border.Lines="All" Text="[dohody.ДатаЗаказа]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="274.05" Width="245.7" Height="28.35" Border.Lines="All" Text="[dohody.Официант]" HorzAlign="Left" Font="Arial, 10pt"/>
+      <TextObject Name="Text14" Left="519.75" Width="151.2" Height="28.35" Border.Lines="All" Text="[dohody.СуммаЗаказа]" HorzAlign="Right" Font="Arial, 10pt"/>
+    </DataBand>
+    <ReportSummaryBand Name="ReportSummary1" Top="142.97" Width="718.2" Height="37.8">
+      <TextObject Name="Text15" Left="340.2" Top="9.45" Width="330.75" Height="28.35" Text="Итоговый доход за период: [totalSum] руб." HorzAlign="Right" Font="Arial, 11pt, style=Bold"/>
+    </ReportSummaryBand>
+    <PageFooterBand Name="PageFooter1" Top="183.44" Width="718.2" Height="85.05">
+      <TextObject Name="Text28" Left="340.2" Top="66.15" Width="56.7" Height="18.9" Text="[Page]" HorzAlign="Center" Font="Arial, 10pt"/>
+      <TextObject Name="Text29" Left="510.3" Top="28.35" Width="207.9" Height="18.9" Text="Дата создания:  [Date]" HorzAlign="Center" Font="Arial, 10pt"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

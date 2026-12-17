@@ -1,74 +1,59 @@
 ﻿using System;
-using System.Data;
-using System.Data.OleDb;
+using System.Linq;
 using System.Windows.Forms;
+using RestaurantApp.data;
 
 namespace RestaurantApp
 {
     public partial class FormSostavZakaza : Form
     {
-        private DataTable dt;
+        private readonly RestaurantContext _context;
 
         public FormSostavZakaza()
         {
             InitializeComponent();
+            _context = new RestaurantContext();
+            dataGridView1.EditingControlShowing += DataGridView1_EditingControlShowing;
             LoadData();
         }
 
         private void LoadData()
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
-            {
-                conn.Open();
-                var adapter = new OleDbDataAdapter("SELECT * FROM СоставЗаказа", conn);
-                dt = new DataTable();
-                adapter.Fill(dt);
-                dataGridView1.DataSource = dt;
-            }
+            dataGridView1.DataSource = _context.SostavZakaza.ToList();
         }
 
         private void btnFind_Click(object sender, EventArgs e)
         {
-            if (dt == null) return;
-            string text = txtSearch.Text.Trim().Replace("'", "''");
-            dt.DefaultView.RowFilter = string.IsNullOrEmpty(text)
-                ? ""
-                : $"Convert(КодЗаказа, 'System.String') LIKE '%{text}%'";
+            string text = txtSearch.Text.Trim();
+            if (int.TryParse(text, out int zakazId))
+            {
+                dataGridView1.DataSource = _context.SostavZakaza
+                    .Where(x => x.КодЗаказа == zakazId)
+                    .ToList();
+            }
+            else
+            {
+                LoadData();
+            }
         }
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            // Простое добавление прямо через DataTable
-            var row = dt.NewRow();
-            row["КодБлюда"] = 0;
-            row["Количество"] = 0;
-            row["КодЗаказа"] = 0;
-            row["Цена"] = 0;
-            row["Сумма"] = 0;
-            dt.Rows.Add(row);
-
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            _context.SostavZakaza.Add(new SostavZakaza
             {
-                conn.Open();
-                var adapter = new OleDbDataAdapter("SELECT * FROM СоставЗаказа", conn);
-                var builder = new OleDbCommandBuilder(adapter);
-                adapter.Update(dt);
-            }
+                КодБлюда = 0,
+                Количество = 0,
+                КодЗаказа = 0,
+                Цена = 0,
+                Сумма = 0
+            });
+            _context.SaveChanges();
             LoadData();
         }
 
         private void btnEdit_Click(object sender, EventArgs e)
         {
-            if (dataGridView1.CurrentRow == null) return;
-            int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["КодСоставаЗаказа"].Value);
-
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
-            {
-                conn.Open();
-                var adapter = new OleDbDataAdapter("SELECT * FROM СоставЗаказа", conn);
-                var builder = new OleDbCommandBuilder(adapter);
-                adapter.Update(dt);
-            }
+            _context.SaveChanges();
             MessageBox.Show("Изменения сохранены.");
         }
 
@@ -78,16 +63,31 @@ namespace RestaurantApp
             int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["КодСоставаЗаказа"].Value);
 
             if (MessageBox.Show("Удалить запись?", "Подтверждение",
-                MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+                return;
 
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            var item = _context.SostavZakaza.Find(id);
+            if (item != null)
             {
-                conn.Open();
-                var cmd = new OleDbCommand("DELETE FROM СоставЗаказа WHERE КодСоставаЗаказа = ?", conn);
-                cmd.Parameters.AddWithValue("?", id);
-                cmd.ExecuteNonQuery();
+                _context.SostavZakaza.Remove(item);
+                _context.SaveChanges();
             }
             LoadData();
+        }
+
+        private void DataGridView1_EditingControlShowing(object sender, DataGridViewEditingControlShowingEventArgs e)
+        {
+            if (e.Control is TextBox tb)
+            {
+                tb.KeyPress -= TbOnlyDigits_KeyPress;
+                tb.KeyPress += TbOnlyDigits_KeyPress;
+            }
+        }
+
+        private void TbOnlyDigits_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+                e.Handled = true;
         }
     }
 }

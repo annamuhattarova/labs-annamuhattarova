@@ -1,16 +1,22 @@
 ﻿using System;
-using System.Data.OleDb;
 using System.Windows.Forms;
+using RestaurantApp.data;
 
 namespace RestaurantApp
 {
     public partial class FormBludaEdit : Form
     {
-        private int? id;
+        private readonly RestaurantContext _context;
+        private readonly int? id;
 
         public FormBludaEdit(int? id)
         {
             InitializeComponent();
+            _context = new RestaurantContext();
+
+            txtNorm.KeyPress += TxtNorm_KeyPress;
+            txtCost.KeyPress += TxtCost_KeyPress;
+
             this.id = id;
             if (id.HasValue)
                 LoadRecord(id.Value);
@@ -18,51 +24,49 @@ namespace RestaurantApp
 
         private void LoadRecord(int id)
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            var item = _context.Bluda.Find(id);
+            if (item != null)
             {
-                conn.Open();
-                var cmd = new OleDbCommand("SELECT * FROM Блюда WHERE КодБлюда = ?", conn);
-                cmd.Parameters.AddWithValue("?", id);
-                using (var r = cmd.ExecuteReader())
-                {
-                    if (r.Read())
-                    {
-                        txtName.Text = r["НазваниеБлюда"].ToString();
-                        txtProducts.Text = r["ПереченьПродуктов"].ToString();
-                        txtNorm.Text = r["НормаРасхода"].ToString();
-                        txtCost.Text = r["Стоимость"].ToString();
-                    }
-                }
+                txtName.Text = item.НазваниеБлюда;
+                txtProducts.Text = item.ПереченьПродуктов;
+                txtNorm.Text = item.НормаРасхода;
+                txtCost.Text = item.Стоимость.ToString();
             }
         }
 
         private void btnOk_Click(object sender, EventArgs e)
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            if (!decimal.TryParse(txtCost.Text, out decimal cost))
             {
-                conn.Open();
-                OleDbCommand cmd;
-                if (id.HasValue)
-                {
-                    cmd = new OleDbCommand(
-                        "UPDATE Блюда SET НазваниеБлюда=?, ПереченьПродуктов=?, НормаРасхода=?, Стоимость=? WHERE КодБлюда=?", conn);
-                    cmd.Parameters.AddWithValue("?", txtName.Text);
-                    cmd.Parameters.AddWithValue("?", txtProducts.Text);
-                    cmd.Parameters.AddWithValue("?", txtNorm.Text);
-                    cmd.Parameters.AddWithValue("?", txtCost.Text);
-                    cmd.Parameters.AddWithValue("?", id.Value);
-                }
-                else
-                {
-                    cmd = new OleDbCommand(
-                        "INSERT INTO Блюда (НазваниеБлюда, ПереченьПродуктов, НормаРасхода, Стоимость) VALUES (?, ?, ?, ?)", conn);
-                    cmd.Parameters.AddWithValue("?", txtName.Text);
-                    cmd.Parameters.AddWithValue("?", txtProducts.Text);
-                    cmd.Parameters.AddWithValue("?", txtNorm.Text);
-                    cmd.Parameters.AddWithValue("?", txtCost.Text);
-                }
-                cmd.ExecuteNonQuery();
+                MessageBox.Show("Введите корректную стоимость (только цифры).", "Ошибка ввода",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtCost.Focus();
+                return;
             }
+
+            if (id.HasValue)
+            {
+                var item = _context.Bluda.Find(id.Value);
+                if (item != null)
+                {
+                    item.НазваниеБлюда = txtName.Text;
+                    item.ПереченьПродуктов = txtProducts.Text;
+                    item.НормаРасхода = txtNorm.Text;
+                    item.Стоимость = cost;
+                }
+            }
+            else
+            {
+                _context.Bluda.Add(new Bludo
+                {
+                    НазваниеБлюда = txtName.Text,
+                    ПереченьПродуктов = txtProducts.Text,
+                    НормаРасхода = txtNorm.Text,
+                    Стоимость = cost
+                });
+            }
+
+            _context.SaveChanges();
             DialogResult = DialogResult.OK;
             Close();
         }
@@ -71,6 +75,18 @@ namespace RestaurantApp
         {
             DialogResult = DialogResult.Cancel;
             Close();
+        }
+
+        private void TxtNorm_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != '/')
+                e.Handled = true;
+        }
+
+        private void TxtCost_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+                e.Handled = true;
         }
     }
 }

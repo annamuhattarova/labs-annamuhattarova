@@ -1,39 +1,34 @@
 ﻿using System;
-using System.Data;
-using System.Data.OleDb;
+using System.Linq;
 using System.Windows.Forms;
+using Microsoft.EntityFrameworkCore;
+using RestaurantApp.data;
 
 namespace RestaurantApp
 {
     public partial class FormBluda : Form
     {
-        private DataTable dt;
+        private readonly RestaurantContext _context;
 
         public FormBluda()
         {
             InitializeComponent();
+            _context = new RestaurantContext();
+            dataGridView1.EditingControlShowing += DataGridView1_EditingControlShowing;
             LoadData();
         }
 
         private void LoadData()
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
-            {
-                conn.Open();
-                var adapter = new OleDbDataAdapter("SELECT * FROM Блюда", conn);
-                dt = new DataTable();
-                adapter.Fill(dt);
-                dataGridView1.DataSource = dt;
-            }
+            dataGridView1.DataSource = _context.Bluda.AsNoTracking().ToList();
         }
 
         private void btnFind_Click(object sender, EventArgs e)
         {
-            if (dt == null) return;
-            string text = txtSearch.Text.Trim().Replace("'", "''");
-            dt.DefaultView.RowFilter = string.IsNullOrEmpty(text)
-                ? ""
-                : $"НазваниеБлюда LIKE '%{text}%'";
+            string text = txtSearch.Text.Trim();
+            dataGridView1.DataSource = string.IsNullOrEmpty(text)
+                ? _context.Bluda.AsNoTracking().ToList()
+                : _context.Bluda.AsNoTracking().Where(b => b.НазваниеБлюда.Contains(text)).ToList();
         }
 
         private void btnAdd_Click(object sender, EventArgs e)
@@ -65,14 +60,40 @@ namespace RestaurantApp
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
                 return;
 
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            var item = _context.Bluda.Find(id);
+            if (item != null)
             {
-                conn.Open();
-                var cmd = new OleDbCommand("DELETE FROM Блюда WHERE КодБлюда = ?", conn);
-                cmd.Parameters.AddWithValue("?", id);
-                cmd.ExecuteNonQuery();
+                _context.Bluda.Remove(item);
+                _context.SaveChanges();
             }
             LoadData();
+        }
+
+        private void DataGridView1_EditingControlShowing(object sender, DataGridViewEditingControlShowingEventArgs e)
+        {
+            if (e.Control is TextBox tb)
+            {
+                tb.KeyPress -= TbOnlyDigits_KeyPress;
+                tb.KeyPress -= TbDigitsAndSlash_KeyPress;
+
+                string colName = dataGridView1.CurrentCell.OwningColumn.Name;
+                if (colName == "КодБлюда" || colName == "Стоимость")
+                    tb.KeyPress += TbOnlyDigits_KeyPress;
+                else if (colName == "НормаРасхода")
+                    tb.KeyPress += TbDigitsAndSlash_KeyPress;
+            }
+        }
+
+        private void TbOnlyDigits_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
+                e.Handled = true;
+        }
+
+        private void TbDigitsAndSlash_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != '/')
+                e.Handled = true;
         }
     }
 }

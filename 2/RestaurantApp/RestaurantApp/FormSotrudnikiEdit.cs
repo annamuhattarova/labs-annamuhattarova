@@ -1,75 +1,81 @@
 ﻿using System;
-using System.Data.OleDb;
 using System.Windows.Forms;
+using RestaurantApp.data;
 
 namespace RestaurantApp
 {
     public partial class FormSotrudnikiEdit : Form
     {
-        private int? id;
+        private readonly RestaurantContext _context;
+        private readonly int? id;
+
         public FormSotrudnikiEdit(int? id)
         {
             InitializeComponent();
+            _context = new RestaurantContext();
+
+            txtDate.KeyPress += TxtDate_KeyPress;
+            txtTel.KeyPress += TxtTel_KeyPress;
+
             this.id = id;
-            if (id.HasValue) LoadRecord(id.Value);
+            if (id.HasValue)
+                LoadRecord(id.Value);
         }
 
         private void LoadRecord(int id)
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            var item = _context.Sotrudniki.Find(id);
+            if (item != null)
             {
-                conn.Open();
-                var cmd = new OleDbCommand("SELECT * FROM Сотрудники WHERE КодСотрудника = ?", conn);
-                cmd.Parameters.AddWithValue("?", id);
-                using (var r = cmd.ExecuteReader())
-                {
-                    if (r.Read())
-                    {
-                        txtFam.Text = r["Фамилия"].ToString();
-                        txtImya.Text = r["Имя"].ToString();
-                        txtOtch.Text = r["Отчество"].ToString();
-                        txtDate.Text = r["ДатаРождения"].ToString();
-                        txtAdres.Text = r["Адрес"].ToString();
-                        txtTel.Text = r["Телефон"].ToString();
-                        txtDolzhn.Text = r["Должность"].ToString();
-                    }
-                }
+                txtFam.Text = item.Фамилия;
+                txtImya.Text = item.Имя;
+                txtOtch.Text = item.Отчество;
+                txtDate.Text = item.ДатаРождения;
+                txtAdres.Text = item.Адрес;
+                txtTel.Text = item.Телефон;
+                txtDolzhn.Text = item.Должность;
             }
         }
 
         private void btnOk_Click(object sender, EventArgs e)
         {
-            using (var conn = new OleDbConnection(DbConfig.ConnString))
+            if (!DateTime.TryParse(txtDate.Text, out DateTime birthDate))
             {
-                conn.Open();
-                OleDbCommand cmd;
-                if (id.HasValue)
-                {
-                    cmd = new OleDbCommand(
-                        "UPDATE Сотрудники SET Фамилия=?, Имя=?, Отчество=?, ДатаРождения=?, Адрес=?, Телефон=?, Должность=? WHERE КодСотрудника=?", conn);
-                    cmd.Parameters.AddWithValue("?", txtFam.Text);
-                    cmd.Parameters.AddWithValue("?", txtImya.Text);
-                    cmd.Parameters.AddWithValue("?", txtOtch.Text);
-                    cmd.Parameters.AddWithValue("?", txtDate.Text);
-                    cmd.Parameters.AddWithValue("?", txtAdres.Text);
-                    cmd.Parameters.AddWithValue("?", txtTel.Text);
-                    cmd.Parameters.AddWithValue("?", txtDolzhn.Text);
-                    cmd.Parameters.AddWithValue("?", id.Value);
-                }
-                else
-                {
-                    cmd = new OleDbCommand(
-                        "INSERT INTO Сотрудники (Фамилия, Имя, Отчество, ДатаРождения, Адрес, Телефон, Должность) VALUES (?, ?, ?, ?, ?, ?, ?)", conn);
-                    cmd.Parameters.AddWithValue("?", txtFam.Text);
-                    cmd.Parameters.AddWithValue("?", txtImya.Text);
-                    cmd.Parameters.AddWithValue("?", txtOtch.Text);
-                    cmd.Parameters.AddWithValue("?", txtDate.Text);
-                    cmd.Parameters.AddWithValue("?", txtAdres.Text);
-                    cmd.Parameters.AddWithValue("?", txtTel.Text);
-                    cmd.Parameters.AddWithValue("?", txtDolzhn.Text);
-                }
-                cmd.ExecuteNonQuery();
+                MessageBox.Show("Введите корректную дату рождения в формате ДД.ММ.ГГГГ.", "Ошибка ввода",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtDate.Focus();
+                return;
             }
+
+            if (id.HasValue)
+            {
+                var item = _context.Sotrudniki.Find(id.Value);
+                if (item != null)
+                {
+                    item.Фамилия = txtFam.Text;
+                    item.Имя = txtImya.Text;
+                    item.Отчество = txtOtch.Text;
+                    item.ДатаРождения = birthDate.ToString("dd.MM.yyyy");
+                    item.Адрес = txtAdres.Text;
+                    item.Телефон = txtTel.Text;
+                    item.Должность = txtDolzhn.Text;
+                }
+            }
+            else
+            {
+                _context.Sotrudniki.Add(new Sotrudnik
+                {
+                    Фамилия = txtFam.Text,
+                    Имя = txtImya.Text,
+                    Отчество = txtOtch.Text,
+                    ДатаРождения = birthDate.ToString("dd.MM.yyyy"),
+                    Адрес = txtAdres.Text,
+                    Телефон = txtTel.Text,
+                    Должность = txtDolzhn.Text
+                });
+            }
+
+            _context.SaveChanges();
             DialogResult = DialogResult.OK;
             Close();
         }
@@ -78,6 +84,23 @@ namespace RestaurantApp
         {
             DialogResult = DialogResult.Cancel;
             Close();
+        }
+
+        private void TxtDate_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != '.')
+                e.Handled = true;
+        }
+
+        private void TxtTel_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (char.IsControl(e.KeyChar) || char.IsDigit(e.KeyChar))
+                return;
+
+            if (e.KeyChar == '+' && sender is TextBox tb && tb.SelectionStart == 0 && !tb.Text.Contains("+"))
+                return;
+
+            e.Handled = true;
         }
     }
 }
